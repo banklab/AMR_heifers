@@ -5,8 +5,8 @@
 #SBATCH --cpus-per-task=4
 #SBATCH --job-name=filter_file
 #SBATCH --partition=pibu_el8
-#SBATCH --output=/data/users/aikiror/AMR/Code/step1/logFiles/3.5_generate_alt_gene_count_for_scoary2/output_%a.o
-#SBATCH --error=/data/users/aikiror/AMR/Code/step1/logFiles/3.5_generate_alt_gene_count_for_scoary2/error_%a.e
+#SBATCH --output=/data/users/aikiror/AMR/Code/step1/logFiles/3.5_generate_alt_gene_count_for_scoary2/output_%A_%a.o
+#SBATCH --error=/data/users/aikiror/AMR/Code/step1/logFiles/3.5_generate_alt_gene_count_for_scoary2/error_%A_%a.e
 #SBATCH --mail-user=amo.ikiror@students.unibe.ch
 #SBATCH --mail-type=begin,end,fail
 

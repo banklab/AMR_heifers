@@ -5,8 +5,8 @@
 #SBATCH --cpus-per-task=4
 #SBATCH --job-name=filter_file
 #SBATCH --partition=pibu_el8
-#SBATCH --output=/data/users/aikiror/AMR/Code/step1/logFiles/3.75_antibiotic_family_traits/output_%a.o
-#SBATCH --error=/data/users/aikiror/AMR/Code/step1/logFiles/3.75_antibiotic_family_traits/error_%a.e
+#SBATCH --output=/data/users/aikiror/AMR/Code/step1/logFiles/3.75_antibiotic_family_traits/output_%A_%a.o
+#SBATCH --error=/data/users/aikiror/AMR/Code/step1/logFiles/3.75_antibiotic_family_traits/error_%A_%a.e
 #SBATCH --mail-user=amo.ikiror@students.unibe.ch
 #SBATCH --mail-type=begin,end,fail
 
