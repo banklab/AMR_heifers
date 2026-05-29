@@ -1,4 +1,16 @@
 Code/step1/logFiles
 Code/step1/output
+Code/step2/output
+Code/step2/logFiles
 Code/tools
 Code/files
+Code/avg_greater_than1.csv
+Code/rm_indels.SNPS
+bi_allelic.SNPS.bi.log
+bi_allelic.SNPS.bi.recode.vcf
+isolates_QC.ldepth.mean
+isolates_QC.log
+isolates_QC.lqual
+SNPS_only.log
+SNPS_only.recode.vcf
+Code/step2/metadata_VCF_list
