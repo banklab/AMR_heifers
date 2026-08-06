@@ -15,6 +15,7 @@ SNPS_only.log
 SNPS_only.recode.vcf
 Code/step2/metadata_VCF_list
 Code/step2/files
+/Code/step2/piawka_metadata
 Code/step1.5_scoary2_output_processing/output
 Code/step1.5_scoary2_output_processing/logfiles
 Code/alt_step2_vcftools_fst/output
