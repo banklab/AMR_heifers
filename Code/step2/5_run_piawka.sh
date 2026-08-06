@@ -22,13 +22,14 @@ mkdir -p ${OUTPUT_DIR}
 
 GROUP_LIST="${WORKDIR}/piawka_metadata/piawka_isolate_list.txt"
 
-VCF_FILE="${WORKDIR}/output/3.85_snippy_run_generated_script/core_bgzip.vcf.gz"
+#vcf file has changes in header and contig naming: core.vcf -> /, this.vcf -> _
+VCF_FILE="${WORKDIR}/output/5.15_alter_contig_names_bcftools/underscore_updates_sample_name_core_vcf.gz"
 
 cd "${OUTPUT_DIR}"
 
 echo "[$(date)] Starting analysis..."
 
-piawka calc --vcf /data/users/aikiror/AMR/Code/step2/output/3.85_snippy_run_generated_script/core_bgzip.vcf.gz \
+piawka calc --vcf ${VCF_FILE} \
     --groups ${GROUP_LIST} \
     --stats fst \
     -j 8 > ${OUTPUT_DIR}/piawka_isolates.tsv
