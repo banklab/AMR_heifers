@@ -1,0 +1,1004 @@
+=== 1_extract_per_gene.sh ===
+Started     : Tue Jun  2 23:46:25 CEST 2026
+SCOARY_ROOT : /data/users/aikiror/AMR/Code/step1/output
+OUTDIR      : /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene
+fq cutoff   : 1.0  (1.0 = disabled)
+ep cutoff   : 1.0  (1.0 = disabled)
+
+Scanning for result.tsv files under: /data/users/aikiror/AMR/Code/step1/output
+Found 152 result file(s)
+
+---
+run_folder    : 4.85_individual_run_scoary2
+analysis_type : individual_antibiotic_resistance
+trait         : AMP
+result file   : /data/users/aikiror/AMR/Code/step1/output/4.85_individual_run_scoary2/individual_antibiotic_resistance/traits/AMP/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/4.85_individual_run_scoary2__individual_antibiotic_resistance__AMP__Escherichia_coli_mdfA.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/4.85_individual_run_scoary2__individual_antibiotic_resistance__AMP__TEM-1.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/4.85_individual_run_scoary2__individual_antibiotic_resistance__AMP__floR.tsv
+  genes written: 3
+---
+run_folder    : 4.85_individual_run_scoary2
+analysis_type : individual_antibiotic_resistance
+trait         : CHL
+result file   : /data/users/aikiror/AMR/Code/step1/output/4.85_individual_run_scoary2/individual_antibiotic_resistance/traits/CHL/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/4.85_individual_run_scoary2__individual_antibiotic_resistance__CHL__Escherichia_coli_mdfA.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/4.85_individual_run_scoary2__individual_antibiotic_resistance__CHL__TEM-1.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/4.85_individual_run_scoary2__individual_antibiotic_resistance__CHL__floR.tsv
+  genes written: 3
+---
+run_folder    : 4.85_individual_run_scoary2
+analysis_type : individual_antibiotic_resistance
+trait         : TET
+result file   : /data/users/aikiror/AMR/Code/step1/output/4.85_individual_run_scoary2/individual_antibiotic_resistance/traits/TET/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/4.85_individual_run_scoary2__individual_antibiotic_resistance__TET__tet_B_.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/4.85_individual_run_scoary2__individual_antibiotic_resistance__TET__TEM-1.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/4.85_individual_run_scoary2__individual_antibiotic_resistance__TET__floR.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/4.85_individual_run_scoary2__individual_antibiotic_resistance__TET__Escherichia_coli_mdfA.tsv
+  genes written: 4
+---
+run_folder    : 4.85_individual_run_scoary2
+analysis_type : multidrug_resistance
+trait         : Multidrug
+result file   : /data/users/aikiror/AMR/Code/step1/output/4.85_individual_run_scoary2/multidrug_resistance/traits/Multidrug/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/4.85_individual_run_scoary2__multidrug_resistance__Multidrug__Escherichia_coli_mdfA.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/4.85_individual_run_scoary2__multidrug_resistance__Multidrug__TEM-1.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/4.85_individual_run_scoary2__multidrug_resistance__Multidrug__floR.tsv
+  genes written: 3
+---
+run_folder    : 4_scoary2_analysis
+analysis_type : individual_antibiotic_resistance
+trait         : AMO
+result file   : /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/AMO/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/AMO/result.tsv — skipping
+---
+run_folder    : 4_scoary2_analysis
+analysis_type : individual_antibiotic_resistance
+trait         : AMP
+result file   : /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/AMP/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/AMP/result.tsv — skipping
+---
+run_folder    : 4_scoary2_analysis
+analysis_type : individual_antibiotic_resistance
+trait         : AZM
+result file   : /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/AZM/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/AZM/result.tsv — skipping
+---
+run_folder    : 4_scoary2_analysis
+analysis_type : individual_antibiotic_resistance
+trait         : CAZ
+result file   : /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/CAZ/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/CAZ/result.tsv — skipping
+---
+run_folder    : 4_scoary2_analysis
+analysis_type : individual_antibiotic_resistance
+trait         : CEF
+result file   : /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/CEF/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/CEF/result.tsv — skipping
+---
+run_folder    : 4_scoary2_analysis
+analysis_type : individual_antibiotic_resistance
+trait         : CHL
+result file   : /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/CHL/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/CHL/result.tsv — skipping
+---
+run_folder    : 4_scoary2_analysis
+analysis_type : individual_antibiotic_resistance
+trait         : CIP
+result file   : /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/CIP/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/CIP/result.tsv — skipping
+---
+run_folder    : 4_scoary2_analysis
+analysis_type : individual_antibiotic_resistance
+trait         : CTX
+result file   : /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/CTX/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/CTX/result.tsv — skipping
+---
+run_folder    : 4_scoary2_analysis
+analysis_type : individual_antibiotic_resistance
+trait         : CZN
+result file   : /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/CZN/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/CZN/result.tsv — skipping
+---
+run_folder    : 4_scoary2_analysis
+analysis_type : individual_antibiotic_resistance
+trait         : GMN
+result file   : /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/GMN/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/GMN/result.tsv — skipping
+---
+run_folder    : 4_scoary2_analysis
+analysis_type : individual_antibiotic_resistance
+trait         : MEM
+result file   : /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/MEM/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/MEM/result.tsv — skipping
+---
+run_folder    : 4_scoary2_analysis
+analysis_type : individual_antibiotic_resistance
+trait         : NAL
+result file   : /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/NAL/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/NAL/result.tsv — skipping
+---
+run_folder    : 4_scoary2_analysis
+analysis_type : individual_antibiotic_resistance
+trait         : SMN
+result file   : /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/SMN/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/SMN/result.tsv — skipping
+---
+run_folder    : 4_scoary2_analysis
+analysis_type : individual_antibiotic_resistance
+trait         : SXT
+result file   : /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/SXT/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/SXT/result.tsv — skipping
+---
+run_folder    : 4_scoary2_analysis
+analysis_type : individual_antibiotic_resistance
+trait         : TET
+result file   : /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/TET/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/TET/result.tsv — skipping
+---
+run_folder    : 4_scoary2_analysis
+analysis_type : individual_antibiotic_resistance
+trait         : TIG
+result file   : /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/TIG/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/individual_antibiotic_resistance/traits/TIG/result.tsv — skipping
+---
+run_folder    : 4_scoary2_analysis
+analysis_type : more_than_1_drug_resistance
+trait         : Resi_count
+result file   : /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/more_than_1_drug_resistance/traits/Resi_count/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/more_than_1_drug_resistance/traits/Resi_count/result.tsv — skipping
+---
+run_folder    : 4_scoary2_analysis
+analysis_type : multidrug_resistance
+trait         : Multidrug
+result file   : /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/multidrug_resistance/traits/Multidrug/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/multidrug_resistance/traits/Multidrug/result.tsv — skipping
+---
+run_folder    : 4_scoary2_analysis
+analysis_type : traits_resistance
+trait         : resultat_resi
+result file   : /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/traits_resistance/traits/resultat_resi/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/4_scoary2_analysis/traits_resistance/traits/resultat_resi/result.tsv — skipping
+---
+run_folder    : 5.5_methyl_scoary2_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtM_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/5.5_methyl_scoary2_run/methylated_vs_unmethylated_trait/traits/mdtM_methylated/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/5.5_methyl_scoary2_run__methylated_vs_unmethylated_trait__mdtM_methylated__TEM-1.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/5.5_methyl_scoary2_run__methylated_vs_unmethylated_trait__mdtM_methylated__floR.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/5.5_methyl_scoary2_run__methylated_vs_unmethylated_trait__mdtM_methylated__Escherichia_coli_mdfA.tsv
+  genes written: 3
+---
+run_folder    : 5.80_alt_methyl_scoary2_run
+analysis_type : methylated_vs_unmethylated_trait_no_farmB
+trait         : baeS_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/5.80_alt_methyl_scoary2_run/methylated_vs_unmethylated_trait_no_farmB/traits/baeS_methylated/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/5.80_alt_methyl_scoary2_run__methylated_vs_unmethylated_trait_no_farmB__baeS_methylated__ugd.tsv
+  genes written: 1
+---
+run_folder    : 5.80_alt_methyl_scoary2_run
+analysis_type : methylated_vs_unmethylated_trait_no_farmB
+trait         : mdtP_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/5.80_alt_methyl_scoary2_run/methylated_vs_unmethylated_trait_no_farmB/traits/mdtP_methylated/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/5.80_alt_methyl_scoary2_run__methylated_vs_unmethylated_trait_no_farmB__mdtP_methylated__ugd.tsv
+  genes written: 1
+---
+run_folder    : 5.80_alt_methyl_scoary2_run
+analysis_type : methylated_vs_unmethylated_trait_w_farmB
+trait         : mdtP_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/5.80_alt_methyl_scoary2_run/methylated_vs_unmethylated_trait_w_farmB/traits/mdtP_methylated/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/5.80_alt_methyl_scoary2_run__methylated_vs_unmethylated_trait_w_farmB__mdtP_methylated__ugd.tsv
+  genes written: 1
+---
+run_folder    : 6.5_antibiotic_class_scoary2_run
+analysis_type : traits_antibiotic_class
+trait         : penicillin_beta-lactam
+result file   : /data/users/aikiror/AMR/Code/step1/output/6.5_antibiotic_class_scoary2_run/traits_antibiotic_class/traits/penicillin_beta-lactam/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/6.5_antibiotic_class_scoary2_run__traits_antibiotic_class__penicillin_beta-lactam__TEM-1.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/6.5_antibiotic_class_scoary2_run__traits_antibiotic_class__penicillin_beta-lactam__floR.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/6.5_antibiotic_class_scoary2_run__traits_antibiotic_class__penicillin_beta-lactam__Escherichia_coli_mdfA.tsv
+  genes written: 3
+---
+run_folder    : 6.5_antibiotic_class_scoary2_run
+analysis_type : traits_antibiotic_class
+trait         : phenicol
+result file   : /data/users/aikiror/AMR/Code/step1/output/6.5_antibiotic_class_scoary2_run/traits_antibiotic_class/traits/phenicol/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/6.5_antibiotic_class_scoary2_run__traits_antibiotic_class__phenicol__TEM-1.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/6.5_antibiotic_class_scoary2_run__traits_antibiotic_class__phenicol__floR.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/6.5_antibiotic_class_scoary2_run__traits_antibiotic_class__phenicol__Escherichia_coli_mdfA.tsv
+  genes written: 3
+---
+run_folder    : 6.5_antibiotic_class_scoary2_run
+analysis_type : traits_antibiotic_class
+trait         : tetracycline
+result file   : /data/users/aikiror/AMR/Code/step1/output/6.5_antibiotic_class_scoary2_run/traits_antibiotic_class/traits/tetracycline/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/6.5_antibiotic_class_scoary2_run__traits_antibiotic_class__tetracycline__tet_B_.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/6.5_antibiotic_class_scoary2_run__traits_antibiotic_class__tetracycline__TEM-1.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/6.5_antibiotic_class_scoary2_run__traits_antibiotic_class__tetracycline__floR.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/6.5_antibiotic_class_scoary2_run__traits_antibiotic_class__tetracycline__Escherichia_coli_mdfA.tsv
+  genes written: 4
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : individual_antibiotic_resistance
+trait         : AMP
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/AMP/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/AMP/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : individual_antibiotic_resistance
+trait         : AZM
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/AZM/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/AZM/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : individual_antibiotic_resistance
+trait         : CAZ
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/CAZ/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/CAZ/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : individual_antibiotic_resistance
+trait         : CEF
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/CEF/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/CEF/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : individual_antibiotic_resistance
+trait         : CHL
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/CHL/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/CHL/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : individual_antibiotic_resistance
+trait         : CIP
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/CIP/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/CIP/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : individual_antibiotic_resistance
+trait         : CTX
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/CTX/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/CTX/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : individual_antibiotic_resistance
+trait         : CZN
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/CZN/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/CZN/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : individual_antibiotic_resistance
+trait         : GMN
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/GMN/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/GMN/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : individual_antibiotic_resistance
+trait         : MEM
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/MEM/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/MEM/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : individual_antibiotic_resistance
+trait         : NAL
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/NAL/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/NAL/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : individual_antibiotic_resistance
+trait         : SXT
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/SXT/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/SXT/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : individual_antibiotic_resistance
+trait         : TET
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/TET/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/TET/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : individual_antibiotic_resistance
+trait         : TIG
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/TIG/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/individual_antibiotic_resistance/traits/TIG/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : acrD_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/acrD_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/acrD_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : acrE_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/acrE_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/acrE_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : acrF_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/acrF_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/acrF_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : bacA_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/bacA_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/bacA_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : baeR_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/baeR_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/baeR_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : baeS_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/baeS_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/baeS_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : cpxA_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/cpxA_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/cpxA_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : emrA_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/emrA_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/emrA_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : emrB_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/emrB_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/emrB_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : emrK_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/emrK_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/emrK_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : emrR_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/emrR_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/emrR_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : emrY_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/emrY_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/emrY_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : evgA_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/evgA_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/evgA_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : evgS_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/evgS_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/evgS_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : gadW_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/gadW_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/gadW_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : gadX_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/gadX_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/gadX_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : kdpE_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/kdpE_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/kdpE_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : marA_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/marA_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/marA_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtB_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/mdtB_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/mdtB_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtC_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/mdtC_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/mdtC_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtE_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/mdtE_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/mdtE_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtF_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/mdtF_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/mdtF_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtG_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/mdtG_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/mdtG_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtH_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/mdtH_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/mdtH_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtM_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/mdtM_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/mdtM_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtN_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/mdtN_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/mdtN_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtO_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/mdtO_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/mdtO_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtP_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/mdtP_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/mdtP_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : msbA_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/msbA_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/msbA_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : tet(B)_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/tet(B)_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/tet(B)_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : tolC_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/tolC_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/tolC_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : methylated_vs_unmethylated_trait
+trait         : yojI_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/yojI_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/methylated_vs_unmethylated_trait/traits/yojI_methylated/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : traits_antibiotic_class
+trait         : cephalosporin
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/traits_antibiotic_class/traits/cephalosporin/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/traits_antibiotic_class/traits/cephalosporin/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : traits_antibiotic_class
+trait         : fluoroquinolone
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/traits_antibiotic_class/traits/fluoroquinolone/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/traits_antibiotic_class/traits/fluoroquinolone/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : traits_antibiotic_class
+trait         : macrolide
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/traits_antibiotic_class/traits/macrolide/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/traits_antibiotic_class/traits/macrolide/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : traits_antibiotic_class
+trait         : penicillin_beta-lactam
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/traits_antibiotic_class/traits/penicillin_beta-lactam/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/traits_antibiotic_class/traits/penicillin_beta-lactam/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : traits_antibiotic_class
+trait         : phenicol
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/traits_antibiotic_class/traits/phenicol/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/traits_antibiotic_class/traits/phenicol/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : traits_antibiotic_class
+trait         : sulfonamide
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/traits_antibiotic_class/traits/sulfonamide/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/traits_antibiotic_class/traits/sulfonamide/result.tsv — skipping
+---
+run_folder    : 7.5_scoary2_filtered_farmB_run
+analysis_type : traits_antibiotic_class
+trait         : tetracycline
+result file   : /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/traits_antibiotic_class/traits/tetracycline/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/7.5_scoary2_filtered_farmB_run/traits_antibiotic_class/traits/tetracycline/result.tsv — skipping
+---
+run_folder    : 8.5_scoary2_run_no_pairwise_w_farmB
+analysis_type : individual_antibiotic_resistance
+trait         : AMP
+result file   : /data/users/aikiror/AMR/Code/step1/output/8.5_scoary2_run_no_pairwise_w_farmB/individual_antibiotic_resistance/traits/AMP/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__individual_antibiotic_resistance__AMP__Escherichia_coli_mdfA.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__individual_antibiotic_resistance__AMP__TEM-1.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__individual_antibiotic_resistance__AMP__floR.tsv
+  genes written: 3
+---
+run_folder    : 8.5_scoary2_run_no_pairwise_w_farmB
+analysis_type : individual_antibiotic_resistance
+trait         : CHL
+result file   : /data/users/aikiror/AMR/Code/step1/output/8.5_scoary2_run_no_pairwise_w_farmB/individual_antibiotic_resistance/traits/CHL/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__individual_antibiotic_resistance__CHL__Escherichia_coli_mdfA.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__individual_antibiotic_resistance__CHL__TEM-1.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__individual_antibiotic_resistance__CHL__floR.tsv
+  genes written: 3
+---
+run_folder    : 8.5_scoary2_run_no_pairwise_w_farmB
+analysis_type : individual_antibiotic_resistance
+trait         : TET
+result file   : /data/users/aikiror/AMR/Code/step1/output/8.5_scoary2_run_no_pairwise_w_farmB/individual_antibiotic_resistance/traits/TET/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__individual_antibiotic_resistance__TET__tet_B_.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__individual_antibiotic_resistance__TET__Escherichia_coli_mdfA.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__individual_antibiotic_resistance__TET__TEM-1.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__individual_antibiotic_resistance__TET__floR.tsv
+  genes written: 4
+---
+run_folder    : 8.5_scoary2_run_no_pairwise_w_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtM_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8.5_scoary2_run_no_pairwise_w_farmB/methylated_vs_unmethylated_trait/traits/mdtM_methylated/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__methylated_vs_unmethylated_trait__mdtM_methylated__Escherichia_coli_mdfA.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__methylated_vs_unmethylated_trait__mdtM_methylated__TEM-1.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__methylated_vs_unmethylated_trait__mdtM_methylated__floR.tsv
+  genes written: 3
+---
+run_folder    : 8.5_scoary2_run_no_pairwise_w_farmB
+analysis_type : multidrug_resistance
+trait         : Multidrug
+result file   : /data/users/aikiror/AMR/Code/step1/output/8.5_scoary2_run_no_pairwise_w_farmB/multidrug_resistance/traits/Multidrug/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__multidrug_resistance__Multidrug__Escherichia_coli_mdfA.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__multidrug_resistance__Multidrug__TEM-1.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__multidrug_resistance__Multidrug__floR.tsv
+  genes written: 3
+---
+run_folder    : 8.5_scoary2_run_no_pairwise_w_farmB
+analysis_type : traits_antibiotic_class
+trait         : penicillin_beta-lactam
+result file   : /data/users/aikiror/AMR/Code/step1/output/8.5_scoary2_run_no_pairwise_w_farmB/traits_antibiotic_class/traits/penicillin_beta-lactam/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__traits_antibiotic_class__penicillin_beta-lactam__Escherichia_coli_mdfA.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__traits_antibiotic_class__penicillin_beta-lactam__TEM-1.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__traits_antibiotic_class__penicillin_beta-lactam__floR.tsv
+  genes written: 3
+---
+run_folder    : 8.5_scoary2_run_no_pairwise_w_farmB
+analysis_type : traits_antibiotic_class
+trait         : phenicol
+result file   : /data/users/aikiror/AMR/Code/step1/output/8.5_scoary2_run_no_pairwise_w_farmB/traits_antibiotic_class/traits/phenicol/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__traits_antibiotic_class__phenicol__Escherichia_coli_mdfA.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__traits_antibiotic_class__phenicol__TEM-1.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__traits_antibiotic_class__phenicol__floR.tsv
+  genes written: 3
+---
+run_folder    : 8.5_scoary2_run_no_pairwise_w_farmB
+analysis_type : traits_antibiotic_class
+trait         : tetracycline
+result file   : /data/users/aikiror/AMR/Code/step1/output/8.5_scoary2_run_no_pairwise_w_farmB/traits_antibiotic_class/traits/tetracycline/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__traits_antibiotic_class__tetracycline__tet_B_.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__traits_antibiotic_class__tetracycline__Escherichia_coli_mdfA.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__traits_antibiotic_class__tetracycline__TEM-1.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/8.5_scoary2_run_no_pairwise_w_farmB__traits_antibiotic_class__tetracycline__floR.tsv
+  genes written: 4
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : individual_antibiotic_resistance
+trait         : AMP
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/AMP/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/AMP/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : individual_antibiotic_resistance
+trait         : AZM
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/AZM/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/AZM/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : individual_antibiotic_resistance
+trait         : CAZ
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/CAZ/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/CAZ/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : individual_antibiotic_resistance
+trait         : CEF
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/CEF/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/CEF/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : individual_antibiotic_resistance
+trait         : CHL
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/CHL/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/CHL/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : individual_antibiotic_resistance
+trait         : CIP
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/CIP/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/CIP/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : individual_antibiotic_resistance
+trait         : CTX
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/CTX/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/CTX/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : individual_antibiotic_resistance
+trait         : CZN
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/CZN/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/CZN/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : individual_antibiotic_resistance
+trait         : GMN
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/GMN/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/GMN/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : individual_antibiotic_resistance
+trait         : MEM
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/MEM/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/MEM/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : individual_antibiotic_resistance
+trait         : NAL
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/NAL/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/NAL/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : individual_antibiotic_resistance
+trait         : SXT
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/SXT/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/SXT/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : individual_antibiotic_resistance
+trait         : TET
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/TET/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/TET/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : individual_antibiotic_resistance
+trait         : TIG
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/TIG/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/individual_antibiotic_resistance/traits/TIG/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : acrD_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/acrD_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/acrD_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : acrE_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/acrE_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/acrE_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : acrF_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/acrF_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/acrF_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : bacA_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/bacA_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/bacA_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : baeR_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/baeR_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/baeR_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : baeS_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/baeS_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/baeS_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : cpxA_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/cpxA_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/cpxA_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : emrA_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/emrA_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/emrA_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : emrB_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/emrB_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/emrB_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : emrK_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/emrK_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/emrK_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : emrR_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/emrR_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/emrR_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : emrY_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/emrY_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/emrY_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : evgA_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/evgA_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/evgA_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : evgS_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/evgS_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/evgS_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : gadW_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/gadW_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/gadW_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : gadX_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/gadX_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/gadX_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : kdpE_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/kdpE_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/kdpE_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : marA_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/marA_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/marA_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtB_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/mdtB_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/mdtB_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtC_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/mdtC_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/mdtC_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtE_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/mdtE_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/mdtE_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtF_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/mdtF_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/mdtF_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtG_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/mdtG_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/mdtG_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtH_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/mdtH_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/mdtH_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtM_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/mdtM_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/mdtM_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtN_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/mdtN_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/mdtN_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtO_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/mdtO_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/mdtO_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : mdtP_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/mdtP_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/mdtP_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : msbA_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/msbA_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/msbA_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : tet(B)_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/tet(B)_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/tet(B)_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : tolC_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/tolC_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/tolC_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : methylated_vs_unmethylated_trait
+trait         : yojI_methylated
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/yojI_methylated/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/methylated_vs_unmethylated_trait/traits/yojI_methylated/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : traits_antibiotic_class
+trait         : cephalosporin
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/traits_antibiotic_class/traits/cephalosporin/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/traits_antibiotic_class/traits/cephalosporin/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : traits_antibiotic_class
+trait         : fluoroquinolone
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/traits_antibiotic_class/traits/fluoroquinolone/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/traits_antibiotic_class/traits/fluoroquinolone/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : traits_antibiotic_class
+trait         : macrolide
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/traits_antibiotic_class/traits/macrolide/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/traits_antibiotic_class/traits/macrolide/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : traits_antibiotic_class
+trait         : penicillin_beta-lactam
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/traits_antibiotic_class/traits/penicillin_beta-lactam/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/traits_antibiotic_class/traits/penicillin_beta-lactam/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : traits_antibiotic_class
+trait         : phenicol
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/traits_antibiotic_class/traits/phenicol/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/traits_antibiotic_class/traits/phenicol/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : traits_antibiotic_class
+trait         : sulfonamide
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/traits_antibiotic_class/traits/sulfonamide/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/traits_antibiotic_class/traits/sulfonamide/result.tsv — skipping
+---
+run_folder    : 8_scoary2_run_no_pairwise_no_farmB
+analysis_type : traits_antibiotic_class
+trait         : tetracycline
+result file   : /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/traits_antibiotic_class/traits/tetracycline/result.tsv
+WARN: No coverage-matrix.tsv alongside /data/users/aikiror/AMR/Code/step1/output/8_scoary2_run_no_pairwise_no_farmB/traits_antibiotic_class/traits/tetracycline/result.tsv — skipping
+---
+run_folder    : 9_motif_methylation_scoary_all_isolates
+analysis_type : motif_methylation_trait_no_farmB
+trait         : m6A__GAAGNNNNNNNTGAY
+result file   : /data/users/aikiror/AMR/Code/step1/output/9_motif_methylation_scoary_all_isolates/motif_methylation_trait_no_farmB/traits/m6A__GAAGNNNNNNNTGAY/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/9_motif_methylation_scoary_all_isolates__motif_methylation_trait_no_farmB__m6A__GAAGNNNNNNNTGAY__ugd.tsv
+  genes written: 1
+---
+run_folder    : 9_motif_methylation_scoary_all_isolates
+analysis_type : motif_methylation_trait_no_farmB
+trait         : m6A__RTCANNNNNNNCTTC
+result file   : /data/users/aikiror/AMR/Code/step1/output/9_motif_methylation_scoary_all_isolates/motif_methylation_trait_no_farmB/traits/m6A__RTCANNNNNNNCTTC/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/9_motif_methylation_scoary_all_isolates__motif_methylation_trait_no_farmB__m6A__RTCANNNNNNNCTTC__ugd.tsv
+  genes written: 1
+---
+run_folder    : 9_motif_methylation_scoary_all_isolates
+analysis_type : motif_methylation_trait_no_farmB
+trait         : m6A__TGANNNNNNTCCA
+result file   : /data/users/aikiror/AMR/Code/step1/output/9_motif_methylation_scoary_all_isolates/motif_methylation_trait_no_farmB/traits/m6A__TGANNNNNNTCCA/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/9_motif_methylation_scoary_all_isolates__motif_methylation_trait_no_farmB__m6A__TGANNNNNNTCCA__APH_3___-Ib.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/9_motif_methylation_scoary_all_isolates__motif_methylation_trait_no_farmB__m6A__TGANNNNNNTCCA__APH_6_-Id.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/9_motif_methylation_scoary_all_isolates__motif_methylation_trait_no_farmB__m6A__TGANNNNNNTCCA__sul2.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/9_motif_methylation_scoary_all_isolates__motif_methylation_trait_no_farmB__m6A__TGANNNNNNTCCA__tet_B_.tsv
+  genes written: 4
+---
+run_folder    : 9_motif_methylation_scoary_all_isolates
+analysis_type : motif_methylation_trait_no_farmB
+trait         : m6A__TGGANNNNNNTCA
+result file   : /data/users/aikiror/AMR/Code/step1/output/9_motif_methylation_scoary_all_isolates/motif_methylation_trait_no_farmB/traits/m6A__TGGANNNNNNTCA/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/9_motif_methylation_scoary_all_isolates__motif_methylation_trait_no_farmB__m6A__TGGANNNNNNTCA__APH_3___-Ib.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/9_motif_methylation_scoary_all_isolates__motif_methylation_trait_no_farmB__m6A__TGGANNNNNNTCA__APH_6_-Id.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/9_motif_methylation_scoary_all_isolates__motif_methylation_trait_no_farmB__m6A__TGGANNNNNNTCA__sul2.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/9_motif_methylation_scoary_all_isolates__motif_methylation_trait_no_farmB__m6A__TGGANNNNNNTCA__tet_B_.tsv
+  genes written: 4
+---
+run_folder    : 9_motif_methylation_scoary_all_isolates
+analysis_type : motif_methylation_trait_w_farmB
+trait         : m6A__GAAGNNNNNNNTGAY
+result file   : /data/users/aikiror/AMR/Code/step1/output/9_motif_methylation_scoary_all_isolates/motif_methylation_trait_w_farmB/traits/m6A__GAAGNNNNNNNTGAY/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/9_motif_methylation_scoary_all_isolates__motif_methylation_trait_w_farmB__m6A__GAAGNNNNNNNTGAY__ugd.tsv
+  genes written: 1
+---
+run_folder    : 9_motif_methylation_scoary_all_isolates
+analysis_type : motif_methylation_trait_w_farmB
+trait         : m6A__RTCANNNNNNNCTTC
+result file   : /data/users/aikiror/AMR/Code/step1/output/9_motif_methylation_scoary_all_isolates/motif_methylation_trait_w_farmB/traits/m6A__RTCANNNNNNNCTTC/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/9_motif_methylation_scoary_all_isolates__motif_methylation_trait_w_farmB__m6A__RTCANNNNNNNCTTC__ugd.tsv
+  genes written: 1
+---
+run_folder    : 9_motif_methylation_scoary_all_isolates
+analysis_type : motif_methylation_trait_w_farmB
+trait         : m6A__TGANNNNNNTCCA
+result file   : /data/users/aikiror/AMR/Code/step1/output/9_motif_methylation_scoary_all_isolates/motif_methylation_trait_w_farmB/traits/m6A__TGANNNNNNTCCA/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/9_motif_methylation_scoary_all_isolates__motif_methylation_trait_w_farmB__m6A__TGANNNNNNTCCA__tet_B_.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/9_motif_methylation_scoary_all_isolates__motif_methylation_trait_w_farmB__m6A__TGANNNNNNTCCA__APH_3___-Ib.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/9_motif_methylation_scoary_all_isolates__motif_methylation_trait_w_farmB__m6A__TGANNNNNNTCCA__APH_6_-Id.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/9_motif_methylation_scoary_all_isolates__motif_methylation_trait_w_farmB__m6A__TGANNNNNNTCCA__sul2.tsv
+  genes written: 4
+---
+run_folder    : 9_motif_methylation_scoary_all_isolates
+analysis_type : motif_methylation_trait_w_farmB
+trait         : m6A__TGGANNNNNNTCA
+result file   : /data/users/aikiror/AMR/Code/step1/output/9_motif_methylation_scoary_all_isolates/motif_methylation_trait_w_farmB/traits/m6A__TGGANNNNNNTCA/result.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/9_motif_methylation_scoary_all_isolates__motif_methylation_trait_w_farmB__m6A__TGGANNNNNNTCA__tet_B_.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/9_motif_methylation_scoary_all_isolates__motif_methylation_trait_w_farmB__m6A__TGGANNNNNNTCA__APH_3___-Ib.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/9_motif_methylation_scoary_all_isolates__motif_methylation_trait_w_farmB__m6A__TGGANNNNNNTCA__APH_6_-Id.tsv
+  -> wrote: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene/9_motif_methylation_scoary_all_isolates__motif_methylation_trait_w_farmB__m6A__TGGANNNNNNTCA__sul2.tsv
+  genes written: 4
+
+=====================================
+Trait folders processed : 27
+Trait folders skipped   : 125
+Gene files written      : 75
+Output directory        : /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene
+Finished: Tue Jun  2 23:46:29 CEST 2026

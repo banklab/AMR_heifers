@@ -1,0 +1,4 @@
+=== 02b_verify_output.R ===
+master    : /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/2_run_collate_and_filterR/master_long.tsv 
+metadata  : isolate_metadata.tsv 
+

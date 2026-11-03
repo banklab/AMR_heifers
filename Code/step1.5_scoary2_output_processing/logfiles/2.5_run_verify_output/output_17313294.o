@@ -1,0 +1,95 @@
+=== 02b_verify_output.R ===
+master    : /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/2_run_collate_and_filterR/master_long.tsv 
+metadata  : /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/0_prepare_metadata/isolate_metadata.tsv 
+
+
+--- 1. Join completeness ---
+  PASS: No NA in phenotype after join 
+  PASS: No NA in farm after join 
+  PASS: No NA in season after join 
+
+--- 2. Isolate ID consistency ---
+  PASS: All master isolates exist in metadata 
+  PASS: All metadata isolates appear in master 
+
+--- 3. ARG_present vs raw coverage matrix (spot check) ---
+  PASS: Coverage matches master: phenicol / Escherichia_coli_mdfA 
+  PASS: Coverage matches master: m6A__TGGANNNNNNTCA / tet(B) 
+  PASS: Coverage matches master: phenicol / TEM-1 
+  PASS: Coverage matches master: mdtP_methylated / ugd 
+  PASS: Coverage matches master: m6A__TGGANNNNNNTCA / tet(B) 
+
+--- 4. Discordance classification consistency ---
+  PASS: All discordance_class values match ARG_present + phenotype_resistant 
+
+--- 5. Phenotype-trait token matching ---
+  Cross-tab of trait x phenotype_resistant x phenotype:
+# A tibble: 41 × 4
+   trait                  phenotype_resistant phenotype           n
+   <chr>                  <lgl>               <chr>           <int>
+ 1 AMP                    FALSE               SMN-TET            15
+ 2 AMP                    FALSE               pan-susceptible     2
+ 3 AMP                    TRUE                AMP-CHL-SMN         2
+ 4 CHL                    FALSE               SMN-TET            15
+ 5 CHL                    FALSE               pan-susceptible     2
+ 6 CHL                    TRUE                AMP-CHL-SMN         2
+ 7 Multidrug              FALSE               SMN-TET            15
+ 8 Multidrug              FALSE               AMP-CHL-SMN         2
+ 9 Multidrug              FALSE               pan-susceptible     2
+10 TET                    FALSE               AMP-CHL-SMN         2
+11 TET                    FALSE               pan-susceptible     2
+12 TET                    TRUE                SMN-TET            15
+13 baeS_methylated        FALSE               SMN-TET            15
+14 baeS_methylated        FALSE               pan-susceptible     2
+15 m6A__GAAGNNNNNNNTGAY   FALSE               SMN-TET            15
+16 m6A__GAAGNNNNNNNTGAY   FALSE               AMP-CHL-SMN         2
+17 m6A__GAAGNNNNNNNTGAY   FALSE               pan-susceptible     2
+18 m6A__RTCANNNNNNNCTTC   FALSE               SMN-TET            15
+19 m6A__RTCANNNNNNNCTTC   FALSE               AMP-CHL-SMN         2
+20 m6A__RTCANNNNNNNCTTC   FALSE               pan-susceptible     2
+21 m6A__TGANNNNNNTCCA     FALSE               SMN-TET            15
+22 m6A__TGANNNNNNTCCA     FALSE               AMP-CHL-SMN         2
+23 m6A__TGANNNNNNTCCA     FALSE               pan-susceptible     2
+24 m6A__TGGANNNNNNTCA     FALSE               SMN-TET            15
+25 m6A__TGGANNNNNNTCA     FALSE               AMP-CHL-SMN         2
+26 m6A__TGGANNNNNNTCA     FALSE               pan-susceptible     2
+27 mdtM_methylated        FALSE               SMN-TET            15
+28 mdtM_methylated        FALSE               AMP-CHL-SMN         2
+29 mdtM_methylated        FALSE               pan-susceptible     2
+30 mdtP_methylated        FALSE               SMN-TET            15
+31 mdtP_methylated        FALSE               AMP-CHL-SMN         2
+32 mdtP_methylated        FALSE               pan-susceptible     2
+33 penicillin_beta-lactam FALSE               SMN-TET            15
+34 penicillin_beta-lactam FALSE               AMP-CHL-SMN         2
+35 penicillin_beta-lactam FALSE               pan-susceptible     2
+36 phenicol               FALSE               SMN-TET            15
+37 phenicol               FALSE               AMP-CHL-SMN         2
+38 phenicol               FALSE               pan-susceptible     2
+39 tetracycline           FALSE               SMN-TET            15
+40 tetracycline           FALSE               AMP-CHL-SMN         2
+41 tetracycline           FALSE               pan-susceptible     2
+  PASS: phenotype_resistant=TRUE rows contain trait token in phenotype string 
+
+--- 6. Contingency table row sums ---
+  FAIL: All contingency table rows sum to n isolates 
+         12 gene(s) where g+t+ + g+t- + g-t+ + g-t- != n isolates 
+# A tibble: 12 × 5
+   evaluation                                trait    gene  row_total n_isolates
+   <chr>                                     <chr>    <chr>     <dbl>      <int>
+ 1 methylated_vs_unmethylated_trait_no_farmB baeS_me… ugd          17         19
+ 2 methylated_vs_unmethylated_trait_no_farmB mdtP_me… ugd          17         19
+ 3 motif_methylation_trait_no_farmB          m6A__GA… ugd          17         19
+ 4 motif_methylation_trait_no_farmB          m6A__RT… ugd          17         19
+ 5 motif_methylation_trait_no_farmB          m6A__TG… APH(…        17         19
+ 6 motif_methylation_trait_no_farmB          m6A__TG… APH(…        17         19
+ 7 motif_methylation_trait_no_farmB          m6A__TG… sul2         17         19
+ 8 motif_methylation_trait_no_farmB          m6A__TG… tet(…        17         19
+ 9 motif_methylation_trait_no_farmB          m6A__TG… APH(…        17         19
+10 motif_methylation_trait_no_farmB          m6A__TG… APH(…        17         19
+11 motif_methylation_trait_no_farmB          m6A__TG… sul2         17         19
+12 motif_methylation_trait_no_farmB          m6A__TG… tet(…        17         19
+
+===========================
+Checks passed: 12 
+Checks failed: 1 
+Review the FAIL items above before proceeding to visualisation.

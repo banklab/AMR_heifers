@@ -1,0 +1,33 @@
+=== 02_collate_and_filter.R ===
+PER_GENE_DIR : /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene 
+METADATA     : /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/0_prepare_metadata/isolate_metadata.tsv 
+OUTDIR       : /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/2_run_collate_and_filterR 
+
+Reading metadata...
+  Isolates in metadata: 19 
+
+Discovering per-gene TSV files in: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene 
+  Files found: 75 
+
+Parsing per-gene files...
+  Parsed: 75 files
+
+Building long table...
+  Rows (isolate × gene): 1401 
+Joining with metadata...
+Classifying discordance...
+  Discordance class counts:
+# A tibble: 2 × 2
+  discordance_class     n
+  <chr>             <int>
+1 g+t-                652
+2 g-t-                749
+
+Writing output files to: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/2_run_collate_and_filterR 
+  master_long.tsv             : 1401 rows
+  discordant_all.tsv          : 652 rows
+  discordant_gplus_tminus.tsv : 652 rows
+  discordant_gminus_tplus.tsv : 0 rows
+
+=== Done ===
+Finished: 2026-06-03 00:03:16 

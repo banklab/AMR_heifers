@@ -1,0 +1,11 @@
+=== 02_collate_and_filter.R ===
+PER_GENE_DIR : /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene 
+METADATA     : /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/0_prepare_metadata/isolate_metadata.tsv 
+OUTDIR       : /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/2_run_collate_and_filterR 
+
+Reading metadata...
+  Isolates in metadata: 19 
+
+Discovering per-gene TSV files in: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/1_extract_per_gene 
+  Files found: 75 
+

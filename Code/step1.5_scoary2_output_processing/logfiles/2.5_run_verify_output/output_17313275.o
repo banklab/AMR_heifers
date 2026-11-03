@@ -1,0 +1,15 @@
+=== 02b_verify_output.R ===
+master    : /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/2_run_collate_and_filterR/master_long.tsv 
+metadata  : /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/0_prepare_metadata/isolate_metadata.tsv 
+
+
+--- 1. Join completeness ---
+  PASS: No NA in phenotype after join 
+  PASS: No NA in farm after join 
+  PASS: No NA in season after join 
+
+--- 2. Isolate ID consistency ---
+  PASS: All master isolates exist in metadata 
+  PASS: All metadata isolates appear in master 
+
+--- 3. ARG_present vs raw coverage matrix (spot check) ---

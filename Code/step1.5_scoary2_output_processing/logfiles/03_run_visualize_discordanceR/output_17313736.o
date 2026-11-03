@@ -1,0 +1,36 @@
+ggtree available — will use phylogenetic isolate ordering
+=== 03_visualize_discordance.R ===
+master : /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/2_run_collate_and_filterR/master_long.tsv 
+tree   : /data/users/aikiror/AMR/Code/files/core_tree.newick 
+outdir : /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/03_run_visualize_discordanceR 
+
+Loading master table...
+  Rows: 1401 
+  Isolates: 19 
+  Genes: 8 
+  Evaluations: 8 
+
+Determining isolate order...
+  Tree tips: 19 
+  Isolates matched between tree and master: 19 
+Clustering genes for column order...
+  Gene order determined
+
+Building Figure 1a: Discordance heatmap...
+  Saved: 1a_discordance_heatmap_AMR.pdf
+  Saved: 1a_discordance_heatmap_methylation.pdf
+Building Figure 1b: Bar charts...
+  Saved: 1b_i_bar_count_AMR.pdf
+  Saved: 1b_i_bar_count_methylation.pdf
+  Saved: 1b_ii_bar_prop_AMR.pdf
+  Saved: 1b_ii_bar_prop_methylation.pdf
+
+Writing discordance summary tables...
+  Saved: discordant_isolates_summary.tsv
+  Discordant rows: 664 
+    g+t- (silent ARG)       : 586 
+    g-t+ (mystery resistance): 78 
+
+=== Done ===
+Finished: 2026-06-03 01:22:10 
+Outputs in: /data/users/aikiror/AMR/Code/step1.5_scoary2_output_processing/output/03_run_visualize_discordanceR 
