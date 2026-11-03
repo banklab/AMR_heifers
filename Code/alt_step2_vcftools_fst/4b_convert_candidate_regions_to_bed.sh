@@ -27,8 +27,7 @@ bedtools intersect \
 
 cat $OUTPUT_FILE | awk '{print $NF}' | sort -u > ${OUTPUT_DIR}/candidate_genes_unique.txt
 
-# safer approach - use split on = instead of hardcoded offsets
-cat $OUTPUT_FILE | awk 'BEGIN{OFS="\t"; print "win_chr","win_start","win_end","feat_chr","source","feature","feat_start","feat_end","score","strand","frame","ID","name","db_xref","gene","inference","uniprot","locus_tag","product"} {
+awk 'BEGIN{OFS="\t"; FS="\t"; print "win_chr","win_start","win_end","feat_chr","source","feature","feat_start","feat_end","score","strand","frame","ID","name","db_xref","gene","inference","uniprot","locus_tag","product"} {
     win_chr=$1; win_start=$2; win_end=$3
     feat_chr=$4; source=$5; feature=$6
     feat_start=$7; feat_end=$8
@@ -40,7 +39,6 @@ cat $OUTPUT_FILE | awk 'BEGIN{OFS="\t"; print "win_chr","win_start","win_end","f
 
     n=split(attrs, a, ";")
     for(i=1; i<=n; i++) {
-        # split each attribute on first = only
         eq=index(a[i], "=")
         key=substr(a[i], 1, eq-1)
         val=substr(a[i], eq+1)
@@ -62,7 +60,7 @@ cat $OUTPUT_FILE | awk 'BEGIN{OFS="\t"; print "win_chr","win_start","win_end","f
     }
 
     print win_chr, win_start, win_end, feat_chr, source, feature, feat_start, feat_end, score, strand, frame, ID, name, db_xref, gene, inference, uniprot, locus_tag, product
-}' > ${OUTPUT_DIR}/candidate_genes_parsed.tsv
+}' $OUTPUT_FILE > ${OUTPUT_DIR}/candidate_genes_parsed.tsv
 
 # cat $OUTPUT_FILE | awk 'BEGIN{OFS="\t"; print "win_chr","win_start","win_end","feat_chr","source","feature","feat_start","feat_end","strand","frame","ID","inference","locus_tag","note","product"} {
 #     # first 9 cols from bedtools -wa output (window)
