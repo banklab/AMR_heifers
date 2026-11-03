@@ -35,3 +35,6 @@ step3_zoom_5kb_in_20kb
 amr_heifers_final_thesis_pipeline/*/logFiles
 amr_heifers_final_thesis_pipeline/*/output
 amr_heifers_final_thesis_pipeline/files
+amr_heifers_final_thesis_pipeline/step4_VCFtools_analysis/metadata_VCF_list
+amr_heifers_final_thesis_pipeline/tools/scoary-2.sif
+amr_heifers_final_thesis_pipeline/input
