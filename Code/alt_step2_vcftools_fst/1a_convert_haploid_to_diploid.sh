@@ -2,12 +2,14 @@
 #SBATCH --time=4:00:00
 #SBATCH --mem=8gb
 #SBATCH --cpus-per-task=16
-#SBATCH --job-name=piawka
+#SBATCH --job-name=convert_haploid_to_diploid
 #SBATCH --output=/data/users/aikiror/AMR/Code/alt_step2_vcftools_fst/logFiles/1a_convert_haploid_to_diploid/output_%J.o
 #SBATCH --error=/data/users/aikiror/AMR/Code/alt_step2_vcftools_fst/logFiles/1a_convert_haploid_to_diploid/error_%J.e
 #SBATCH --partition=pibu_el8
 
-#/data/users/aikiror/AMR/Code/alt_step2_vcftools_fst/1a_convert_haploid_to_diploid
+
+#change --output, --error up above;
+#change workdir, output_dir, VCF down below
 
 WORKDIR="/data/users/aikiror/AMR/Code/alt_step2_vcftools_fst"
 OUTPUT_DIR="${WORKDIR}/output/1a_convert_haploid_to_diploid"

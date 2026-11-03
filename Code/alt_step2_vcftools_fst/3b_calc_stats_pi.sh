@@ -7,6 +7,11 @@
 #SBATCH --error=/data/users/aikiror/AMR/Code/alt_step2_vcftools_fst/logFiles/3b_calc_stats_pi/error_%J.e
 #SBATCH --partition=pibu_el8
 
+#change --output, --error up above;
+#change workdir, output_dir, VCF down below
+#change window size and step size down below if applicable
+#set up .pop files for each population, if applicable, in the ${POP_FOLDER_strains_gene_sus} folder; each .pop file should contain one sample name per line, corresponding to the samples in the VCF file
+
 #3b_calc_stats_pi
 
 set -euo pipefail

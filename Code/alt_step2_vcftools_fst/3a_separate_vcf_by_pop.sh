@@ -7,6 +7,10 @@
 #SBATCH --error=/data/users/aikiror/AMR/Code/alt_step2_vcftools_fst/logFiles/3a_separate_vcf_by_pop/error_%J.e
 #SBATCH --partition=pibu_el8
 
+#change --output, --error up above;
+#change workdir, output_dir, VCF down below
+#set up .pop files for each population, if applicable, in the ${POP_FOLDER_strains_gene_sus} folder; each .pop file should contain one sample name per line, corresponding to the samples in the VCF file
+
 #3a_separate_vcf_by_pop
 
 set -euo pipefail
@@ -16,14 +20,13 @@ OUTPUT_DIR="${WORKDIR}/output/3a_separate_vcf_by_pop"
 
 mkdir -p $OUTPUT_DIR
 
-OUTPUT_FILE="${OUTPUT_DIR}/filtered_biallelic_SNPs_chr6"    
-
 #bgzipped VCF file
 DIPLOID_VCF="${WORKDIR}/output/1a_convert_haploid_to_diploid/converted_to_diploid_vcf"
 
 #sample list per group
 POP_FOLDER_strains_gene_sus="/data/users/aikiror/AMR/Code/step2/metadata_VCF_list/strains_gene_sus_list"
-POP_FILE_AMP_CHL_SMN="${POP_FOLDER_strains_gene_sus}/AMP_CHL_SMN.pop"
+
+#each is just a text file with one sample name per line, corresponding to the samples in the VCF file; e.g. AMP_CHL_SMN.pop: 1026\n 1336
 POP_FILE_SMN_TET_no_ARG="${POP_FOLDER_strains_gene_sus}/SMN_TET_no_ARG.pop"
 POP_FILE_SMN_TET_wARG="${POP_FOLDER_strains_gene_sus}/SMN_TET_wARG.pop"
 POP_FILE_sus="${POP_FOLDER_strains_gene_sus}/susceptible.pop"

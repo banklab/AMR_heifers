@@ -2,10 +2,15 @@
 #SBATCH --time=1:00:00
 #SBATCH --mem=32gb
 #SBATCH --cpus-per-task=16
-#SBATCH --job-name=piawka
+#SBATCH --job-name=calc_vcf
 #SBATCH --output=/data/users/aikiror/AMR/Code/alt_step2_vcftools_fst/logFiles/2a_calc_vcf/output_%J.o
 #SBATCH --error=/data/users/aikiror/AMR/Code/alt_step2_vcftools_fst/logFiles/2a_calc_vcf/error_%J.e
 #SBATCH --partition=pibu_el8
+
+#change --output, --error up above;
+#change workdir, output_dir, VCF down below
+#change window size and step size down below if applicable
+#alter comparisons as needed
 
 #2a_calc_vcf
 set -euo pipefail
