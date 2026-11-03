@@ -9,6 +9,10 @@
 #SBATCH --mail-user=amo.ikiror@students.unibe.ch
 #SBATCH --mail-type=begin,end,fail
 
+#uses gene_count.tsv instead of gene_matrix.txt, and gene_data_type 'gene-count:\t' instead of 'gene-list:,'
+#uses the core_tree.newick file for phylogenetic correction
+#also uses gene_info.tsv for scoary2 to get the gene names and descriptions
+
 #FINAL
 #4.85_individual_run_scoary2
 #path to container

@@ -19,7 +19,7 @@ set -euo pipefail
 PROJDIR="/data/users/${USER}/AMR/amr_heifers_final_thesis_pipeline"
 WORKDIR="${PROJDIR}/step2_mGWAS_w_scoary2"
 INPUTDIR="${PROJDIR}/input"
-OUTPUTDIR="${WORKDIR}/output/random_pres_abse_2a_scoary2_run"
+OUTPUTDIR="${WORKDIR}/output/2a_scoary2_run"
 mkdir -p "${OUTPUTDIR}"
 
 #copy the tree and the motif methylation traits into place
