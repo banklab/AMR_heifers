@@ -56,20 +56,19 @@ amr_heifers_final_thesis_pipeline/
 │   ├── step2b_scoary2_methylation_files_prep.R       # generation of scoary2 trait/gene matrices ( methylation) where 0 = unmethylated; >0 methylated
 │   ├── step2c_scoary2_threshold_methylation_files_prep.R  # methylation occupancy thresholds: unmethylated = less than 2 ; methylated = 2+
 │   ├── step2d_scoary2_antimicrobial_class_files_prep.R    # generation of scoary2 trait/gene matrices (traits grouped by drug class)
-│   ├── step4_processing_number_of_variants.R         # variant counts per level
 │   ├── step4a_plot_snp_density_across_window_sizes.R # plots snp density for visualization across different window sizes
-│   ├── step4b_processing_pi_fst_tajD_candidates.R    # 20 kb stats, candidate windows
-│   ├── step4c_processing_5kb.R                       # 5 kb zoom nested in 20 kb candidates
-│   ├── step5a_variant_effect_candidate_windows.R     # effect categories, candidates vs genome
-│   ├── step5b_plotVariantEffectDistribution.R        # genome-wide effect distribution
-│   ├── plot_number_and_type_of_variants_at_diff_levels.R  # variant-type summary figure
+│   ├── step4b_processing_pi_fst_tajD_candidates.R    # 20 kb stats, candidate windows, processing and plotting
+│   ├── step4c_processing_5kb.R                       # 5 kb zoom nested in 20 kb candidates, processing and visualization
+│   ├── step5a_variant_effect_candidate_windows.R     # processes and visualizes effect categories in candidate windows
+│   ├── step5b_plotVariantEffectDistribution.R        # processes and visualizes genome-wide effect distribution
+│   ├── plot_number_and_type_of_variants_at_diff_levels.R  # plots the distribution of the different variant-types
 │   └── filterMKadoResults.R                          # MK test output filtering
 │
 ├── step1_initial_filtering_of_dataset/  # phenotype dataset (n=966)
 │   ├── 0a_setup.sh                      # install R packages into the personal library
 │   └── 1a_run_initial_filtering_R.sh    # prevalence, co-resistance, seasonal turnover
 │
-├── step2_mGWAS_w_scoary2/               # pan-GWAS gene–trait association
+├── step2_mGWAS_w_scoary2/               # pan-mGWAS gene–trait association
 │   ├── 0a_set_up_scoary2.sh             # pull scoary-2_latest.sif (login node)
 │   ├── 1a_scoary_resistance_trait_files_prep.sh   # build trait & gene matrices
 │   ├── 1b_CARD_count_of_genes.sh        # ARG counts per isolate from ABRicate/CARD
@@ -81,13 +80,13 @@ amr_heifers_final_thesis_pipeline/
 │   ├── 1b_generate_snippy_sample_list.sh     # snippy-multi sample table
 │   ├── 2a_snippy_multi_run_genbank.sh   # core SNP calling vs the 1527 GenBank reference
 │   ├── 3a_snpEff.sh                     # annotate core.vcf (snippy-bundled database)
-│   ├── 3b_snpSift.sh                    # extract ANN fields (ragged, multi-value)
-│   └── 3c_vcfEffOnePerLine.sh           # one annotation per row -> rectangular table
+│   ├── 3b_snpSift.sh                    # extract ANN fields 
+│   └── 3c_vcfEffOnePerLine.sh           # one annotation per row -> 
 │
 ├── step4_VCFtools_analysis/             # population genomics scan
-│   ├── 1a_convert_haploid_to_diploid.sh # recode haploid GT to homozygous pseudo-diploid
-│   ├── 1b_snp_density.sh                # SNP density sweep, 5–50 kb windows
-│   ├── 1c_visualize_snp_density_R.sh    # plot the sweep (window-size choice)
+│   ├── 1a_convert_haploid_to_diploid.sh # recode haploid genotype to homozygous pseudo-diploid
+│   ├── 1b_snp_density.sh                # SNP density calculated for 5, 10, 15, 20, 25, 30, 40, 50 kb windows
+│   ├── 1c_visualize_snp_density_R.sh    # visualize snp density (window-size choice)
 │   ├── 1d_separate_vcf_by_pop.sh        # split VCF by resistance group (.pop files)
 │   ├── 1e_generate_clean_gff_1527.sh    # strip the ##FASTA block from the Bakta GFF3
 │   ├── 2a_calc_fst.sh                   # windowed Weir–Cockerham FST, 6 comparisons
@@ -95,11 +94,11 @@ amr_heifers_final_thesis_pipeline/
 │   ├── 2c_calc_tajD.sh                  # windowed Tajima's D, per group
 │   ├── 2d_plot_fst_pi_tajD_R.sh         # genome-wide plots + candidate window calling
 │   ├── 2e_compare_card_and_candidate_regions.sh      # ARGs within candidate windows
-│   ├── 3a_bedtools_intersect_candidate_windows.sh    # genes & CARD hits per comparison
-│   ├── 3b_filter_gff_hits_w_locus_tag_and_gene_names.sh   # parse GFF attributes
+│   ├── 3a_bedtools_intersect_candidate_windows.sh    # genes & CARD hits per comparison (20kb window)
+│   ├── 3b_filter_gff_hits_w_locus_tag_and_gene_names.sh   # parse locus tag and gene attributes of genes in 20kb candidate windows
 │   ├── 4a_processing_5kb_R.sh           # 5 kb zoom nested inside 20 kb candidates
 │   ├── 4b_bedtools_intersect_5kb_subset.sh           # genes in the surviving 5 kb bins
-│   ├── 4c_filter_gff_hits_w_locus_tag_and_gene_names_5kb_subset.sh  # locus tags, 5 kb subset
+│   ├── 4c_filter_gff_hits_w_locus_tag_and_gene_names_5kb_subset.sh  # genes and locus tags, 5 kb subset
 │   ├── 5a_sort_and_tabix_gff.sh         # sorted, bgzipped, indexed GFF for region queries
 │   ├── logFiles/
 │   ├── metadata_VCF_list/               # <group>.pop files define the resistance groups
@@ -111,8 +110,8 @@ amr_heifers_final_thesis_pipeline/
 │
 ├── step6_MKtest/                        # McDonald–Kreitman / selection tests
 │   ├── 0a_set_up_MKado.sh               # conda env 'mkadoAMR' (login node)
-│   ├── 1a_snippy_multi_run_on_isolates_w_fasta.sh  # in-group calls vs 1527 FASTA
-│   ├── 1b_snippy_run_on_outgroups.sh    # outgroup calls (E. albertii) vs the same reference
+│   ├── 1a_snippy_multi_run_on_isolates_w_fasta.sh  # all isolates vs 1527 FASTA
+│   ├── 1b_snippy_run_on_outgroups.sh    # outgroup call (E. albertii) vs the same reference
 │   ├── 2a_decompose_multi_allelic_sites.sh         # split multi-allelic records
 │   ├── 3a_extract_candidate_gene_MKado_array_top5KB_candidates.sh  # array: genes from 5 kb subset
 │   ├── 3b_mkado_test_batch_top5KB_candidates.sh    # MK runs on those genes
@@ -120,12 +119,14 @@ amr_heifers_final_thesis_pipeline/
 │   └── 4b_mkado_test_batch_from_20kb_windows.sh    # MK runs on those genes
 │
 ├── files/                               # static reference inputs
-│   ├── annotation_output_w_gff/         # Bakta annotation of reference 1527 (.gbk, .gff)
+│   ├── annotation_output_w_gff/         # Bakta annotation of reference 1527 (.gbk, .gff, .faa, .fna, etc)
 │   ├── annot_of_all_genes_per_heifer_using_Bakta_from_abricate/  # ABRicate CARD per isolate
 │   └── fasta_per_heifer/                # PacBio HiFi assemblies, one per isolate
 │
 ├── input/                               # phenotype data and metadata
 │   └── e_albertii_ASM1690475v2/         # outgroup genome for the MK test
+│   └── Querverweis.csv/                 #phenotypic data on all isolates sampled by Schmid et all
+│   └── zum_rechnen.csv/                #phenotypic data on isolates that were sequenced 
 │
 ├── tools/                               # containers and third-party binaries
 └── README.md
@@ -151,19 +152,17 @@ Reads the phenotypic resistance table (`Querverweis.csv`), computes prevalence b
 
 Builds trait and gene presence/absence matrices from Roary output and ABRicate/CARD calls, then runs scoary2 with permutation testing and pairwise correction. Separate preparation scripts handle resistance traits, drug-class groupings, and Dam methylation traits.
 
-> **Scope note.** The scoary2 and methylation pipelines are operational but did not make it into the thesis write-up. They are retained here as complete, runnable analyses.
-
-> **Interpretation caveat.** The Farm B clonal pair (1026/1336) double-counts in every scoary2 result. The no-Farm-B runs (n=17) are legitimate and the verification script correctly expects 17, not 19.
+> **note.** The scoary2 and methylation pipelines are operational but did not make it into the thesis write-up. They are retained here as complete, runnable analyses.
 
 ### Step 3: Variant Calling and Annotation (`step3_variant_calling_and_annotation/`)
 
-**Purpose:** turn 19 assemblies into an annotated core SNP table.
+**Purpose:** turn 19 assemblies into an annotated core VCF.
 
-Isolate **1527** — pan-susceptible, Farm A, ~5 Mb, 3 contigs, Bakta-annotated — is the internal reference. No external reference is used: the isolates span phylogroups A, B1 and cryptic, so no published genome fits all of them. All coordinates are therefore 1527 coordinates. The **GenBank** form is used here because that is what gives snippy a pre-built snpEff database.
+Isolate **1527** — pan-susceptible, Farm A is the internal reference. All coordinates are therefore 1527 coordinates. The **GenBank** form is used here because that is what gives snippy a pre-built snpEff database.
 
-The snpEff output is ragged — one variant can carry several annotations — so `3c` splits each annotation onto its own row to produce a rectangular table for R.
+ snpEff output:  one variant can carry several annotations — so `3c` splits each annotation onto its own row to produce a rectangular table for R.
 
-> **Structural limitation.** Reference-based calling is blind to accessory content. Plasmids and the ARGs central to this thesis (`sul2`, `tetB`, `TEM-1`, `floR`) are absent from 1527 and cannot appear in `core.vcf`. They are recovered separately via ABRicate/CARD and Roary.
+> **Structural limitation.** Reference-based calling is blind to accessory content. Plasmids and the ARGs central to this thesis (`strA` aka `APH(3'')-Ib`, `strB` aka `APH(6)-Id`,`sul2`, `tetB`, `TEM-1`, `floR`) are absent from 1527 and cannot appear in `core.vcf`. They are recovered separately via ABRicate/CARD and Roary.
 
 ### Step 4: Population Genomics Scan (`step4_VCFtools_analysis/`)
 
@@ -173,12 +172,12 @@ The snpEff output is ragged — one variant can carry several annotations — so
 
 | Group | n | Note |
 |---|---|---|
-| `SMN_TET_wARG` | 10 | clusters around ST718 |
-| `SMN_TET_no_ARG` | 5 | spans ST7083, ST10, ST325-variants |
+| `SMN_TET_wARG` | 10 | 6 of 10 are ST718 |
+| `SMN_TET_no_ARG` | 5 | spans ST7083, ST10, ST325-ST- |
 | `AMP_CHL_SMN` | 2 | Farm B clonal pair (1026/1336), ST677 |
-| `susceptible` | 2 | includes reference 1527 |
+| `susceptible` | 2 | includes reference 1527, and 1341|
 
-**Flow:** pseudo-diploid recoding (`1a`) → window-size sweep (`1b`–`1c`) → per-group VCFs (`1d`) → clean GFF (`1e`) → FST/π/Tajima's D at 20 kb (`2a`–`2c`) → candidate windows (`2d`) → annotation and ARG intersection (`2e`, `3a`–`3b`) → 5 kb zoom nested inside the candidates (`4a`–`4c`) → sorted/indexed GFF for region queries (`5a`).
+**Flow:** pseudo-diploid recoding (`1a`) -> window-size snp-density evaluation (`1b`–`1c`) -> per-group VCFs (`1d`) -> clean GFF (`1e`) -> FST/π/Tajima's D at 20 kb (`2a`–`2c`) -> candidate windows (`2d`) -> annotation and ARG intersection (`2e`, `3a`–`3b`) -> 5 kb zoom nested inside the candidates (`4a`–`4c`) -> sorted/indexed GFF for region queries (`5a`).
 
 Two candidate-window strategies are produced: `95thperc_Fst_5thperc_pi` (combined, the stricter sweep-shaped signature) and `only_95thperc_Fst` (differentiation alone). Thresholds are **per comparison**, not genome-wide, to preserve cross-comparison interpretability.
 
@@ -186,9 +185,8 @@ Two candidate-window strategies are produced: `95thperc_Fst_5thperc_pi` (combine
 
 **Purpose:** describe the functional character of variants inside candidate windows against a genome-wide background for the same isolates.
 
-One effect per site (most severe annotation: HIGH > MODERATE > LOW > MODIFIER). Multi-allelic sites are scored only on the ALT alleles the relevant isolates actually carry. Descriptive only — **no enrichment test** is performed, which would be statistically inappropriate at this scale.
+One effect per site (most severe annotation: HIGH > MODERATE > LOW > MODIFIER). Multi-allelic sites are scored only on the ALT alleles the relevant isolates actually carry. Descriptive only.
 
-> Splice-region variants and compound terms from snpEff are eukaryote-derived artefacts in bacterial data. The actionable categories are missense, synonymous, stop_gained, start_lost and initiator_codon.
 
 ### Step 6: McDonald–Kreitman Test (`step6_MKtest/`)
 
@@ -197,28 +195,6 @@ One effect per site (most severe annotation: HIGH > MODERATE > LOW > MODIFIER). 
 In-group isolates (`1a`) and the *E. albertii* outgroup (`1b`) are called separately against the same 1527 FASTA reference, so both share one coordinate system. In-group isolates and 1527 itself cannot serve as an outgroup — hence the external genome in `input/e_albertii_ASM1690475v2/`.
 
 Multi-allelic sites are decomposed (`2a`) before MKado runs. Candidate genes are then extracted and tested from two sources: the 5 kb subset (`3a`–`3b`) and the 20 kb candidate windows (`4a`–`4b`). Both extraction scripts are SLURM array jobs indexed into a locus-tag list, looking up coordinates from `1527_clean.gff` per task.
-
-> **Framed as exploratory.** At n=19 with clonal structure distributed across all groups, this is hypothesis-generating. Stratification by phylogroup (A/B1/cryptic) is required before pooling.
-
-> MKado 0.6.0 requires Python 3.13 and numpy ≥ 2.4, a completely different stack from the cluster's module-provided Python. Run `module purge` before the setup script, or pip tries to uninstall numpy from a read-only module directory.
-
----
-
-## Standing Caveats
-
-These apply across the whole pipeline and are carried into the write-up.
-
-**Exploratory throughout.** n=19, unequal group sizes, clonal structure. All findings are framed as hypothesis-generating, never as calibrated estimates.
-
-**Pseudo-diploid recoding violates Hardy–Weinberg by construction.** Everything downstream of `step4/1a` is a descriptive genomic scan, not a quantitative population-genetic estimate.
-
-**Sparse-SNP windows are the central vulnerability.** Extreme FST in a window holding a handful of SNPs is a sampling artefact, not a selection signal. SNP count per window is carried in every candidate table; narrative confidence is weighted by SNP density.
-
-**The FST baseline is genome-wide elevated (~0.25–0.40).** The claim is "local peaks above an already-elevated baseline", not "differentiated across the genome".
-
-**Group composition confounds π.** The noARG group spans multiple STs while wARG clusters on one, which is why noARG shows higher within-group π throughout — not only at candidate windows.
-
-**Accessory genome is invisible.** Genes absent from 1527 cannot appear in any coordinate-based analysis here.
 
 ---
 
@@ -232,35 +208,6 @@ These apply across the whole pipeline and are carried into the write-up.
 | `files/annot_of_all_genes_per_heifer_.../1527_card.tsv` | ABRicate CARD screen of 1527 | TSV, 1-based |
 | `input/Querverweis.csv` | Phenotypic resistance, 966 isolates | CSV |
 | `step4_.../metadata_VCF_list/strains_gene_sus_list/*.pop` | Isolate membership per group | one ID per line |
-| `input/cog-24.fun.tab` | COG category mapping | TSV |
-
----
-
-## Conventions
-
-- `set -euo pipefail` at the top of every shell script
-- Numbered scripts; SLURM array jobs index a TSV via awk on `SLURM_ARRAY_TASK_ID`
-- R is called through an sbatch wrapper passing **positional arguments**; no `setwd()` in any R script
-- Append-only modification — extend rather than refactor existing logic
-- `orig_` column preservation before every `data.table` non-equi join
-- Coordinates emitted as both `*_coord_1based.tsv` (vcftools/GFF3-native; joins and reporting) and `*_coord_0based.bed` (`start - 1`; bedtools/IGV only). **No file is named `.bed` unless it was actually converted.**
-- vcftools coordinate inconsistency: π and FST use 1-based `BIN_START`; Tajima's D is 0-based and needs `BIN_START + 1` before merging
-
----
-
-## Approaches Tried and Rejected
-
-Documented so they are not repeated.
-
-| Tool | Why not |
-|---|---|
-| **VEP** | Bakta GFF3 lacks the gene→mRNA→CDS hierarchy VEP requires. snpEff used instead. |
-| **SweeD** | Assumes a freely recombining, non-clonal population. Clonal structure here is distributed across all groups and is not resolvable by excluding `AMP_CHL_SMN`. |
-| **LD analysis** | Insufficient sample size at n=19 with clonal structure. Future direction only. |
-| **enrichR** | Human/mouse-centric libraries, inappropriate for *E. coli*. Formal enrichment testing is also statistically inappropriate at this scale — descriptive COG annotation via eggNOG-mapper is the correct framing. |
-| **Population statistics within ST718** | n=6 with <10 SNPs. Correct approaches at near-zero diversity are methylation comparison, direct SNP enumeration, and accessory/plasmid content comparison. |
-
----
 
 ## Data Availability
 
