@@ -12,6 +12,7 @@ isolates_QC.log
 isolates_QC.lqual
 SNPS_only.log
 SNPS_only.recode.vcf
+multiallelic.pos
 
 Code/step2/metadata_VCF_list
 Code/step2/piawka_metadata
