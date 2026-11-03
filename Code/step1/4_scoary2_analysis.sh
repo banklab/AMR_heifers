@@ -10,6 +10,7 @@
 #SBATCH --mail-type=begin,end,fail
 
 
+#uses gene_matrix.txt instead of gene_presence_absence.csv, and gene_data_type 'gene-count:\t' instead of 'gene-list:,'
 #path to container
 CONTAINER="/data/users/aikiror/AMR/Code/tools/scoary-2_latest.sif"
 

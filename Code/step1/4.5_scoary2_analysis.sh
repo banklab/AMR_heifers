@@ -9,7 +9,7 @@
 #SBATCH --mail-user=amo.ikiror@students.unibe.ch
 #SBATCH --mail-type=begin,end,fail
 
-
+#uses gene_presence_absence.csv instead of gene_matrix.txt, and gene_data_type 'gene-list:,' instead of 'gene-count:\t'
 #path to container
 CONTAINER="/data/users/aikiror/AMR/Code/tools/scoary-2_latest.sif"
 
