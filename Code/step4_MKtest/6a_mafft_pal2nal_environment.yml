@@ -1,0 +1,11 @@
+name: seqtools
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - mafft=7.525         
+  - pal2nal=14.1    
+  - emboss=6.6.0     
+  # emboss (transeq) intentionally left out for now — confirm whether it's
+  # already available as a cluster module like bedtools/bcftools/samtools,
+  # or whether it needs adding here too
