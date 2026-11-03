@@ -1,0 +1,23 @@
+# =============================================================================
+# snippy.yml — snippy / snippy-core / snippy-multi, isolated on purpose
+#
+# snippy pins its own samtools, bcftools, freebayes, vt and a bundled snpEff.
+# Installed alongside other tools it either fails to solve or quietly downgrades
+# them, which changes variant-calling output without any error. Keep it alone.
+#
+# The snpEff used for variant annotation is the snippy-bundled one, so it lives
+# here rather than in amr-tools.
+#
+# Create: conda env create -f env/snippy.yml
+# Freeze: conda env export -n snippy > env/snippy.lock.yml
+# =============================================================================
+name: snippy
+
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+
+dependencies:
+  - snippy
+  - snp-sites           # optional, useful alongside snippy-core output

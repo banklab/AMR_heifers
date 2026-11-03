@@ -1,0 +1,45 @@
+# =============================================================================
+# amr-tools.yml — general bioinformatics tooling for the AMR thesis
+#
+# Deliberately does NOT contain snippy (see env/snippy.yml) — snippy pins a
+# large, old dependency set (samtools/bcftools/freebayes/vt/snpEff) and is the
+# usual cause of an unsolvable or silently downgraded environment when mixed
+# with anything else.
+#
+# Create: conda env create -f env/amr-tools.yml
+# Freeze: conda env export -n amr-tools > env/amr-tools.lock.yml
+# =============================================================================
+name: amr-tools
+
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+
+dependencies:
+  # --- variant / VCF handling ---
+  - bcftools
+  - htslib
+  - samtools
+  - vcftools            # windowed FST, pi, Tajima's D
+  - tabix
+
+  # --- alignment / assembly QC ---
+  - minimap2
+  - quast
+
+  # --- annotation ---
+  - bakta
+  - abricate            # CARD screening
+  - mlst
+  - eggnog-mapper
+  - seqkit
+  - bedtools
+
+  # --- misc ---
+  - csvtk
+  - parallel
+  - python >=3.10
+  - pandas
+  - numpy
+  - biopython

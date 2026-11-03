@@ -1,0 +1,8 @@
+name: mkadoAMR
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+      - mkado==0.6.0  

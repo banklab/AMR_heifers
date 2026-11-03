@@ -1,0 +1,45 @@
+# =============================================================================
+# r-amr.yml — R analysis environment for the AMR thesis
+#
+# Create:   conda env create -f env/r-amr.yml
+# Update:   conda env update -f env/r-amr.yml --prune
+# Activate: source ~/miniconda3/etc/profile.d/conda.sh && conda activate r-amr
+#
+# Once this exists, scripts assume the packages are there — no install.packages()
+# at runtime (01_prevalence_initial_filtering.R --install-missing stays FALSE).
+#
+# Versions are pinned loosely (>=) so the solve succeeds on UBELIX. After the
+# FIRST successful solve, freeze the exact build set:
+#
+#   conda env export -n r-amr > env/r-amr.lock.yml           # exact, platform-specific
+#   conda env export -n r-amr --from-history > env/r-amr.yml # what you asked for
+#
+# and commit the .lock.yml. That lock file, not this one, is what makes a run
+# reproducible six months from now.
+# =============================================================================
+name: r-amr
+
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults          # do NOT fall through to the defaults channel
+
+dependencies:
+  # --- base ---
+  - r-base >=4.5.3
+  - r-essentials        # recommended packages shipped with R
+
+  # --- core analysis stack (ways-of-working) ---
+  - r-tidyverse         # dplyr, ggplot2, tidyr, purrr, readr, stringr
+  - r-data.table        # non-equi joins
+  - r-patchwork         # stacked FST / pi / Tajima's D panels
+  - r-scales
+  - r-eulerr            # proportional Euler/Venn diagrams
+
+  # --- IO / plotting backends (saves hunting cairo errors on headless nodes) ---
+  - r-ragg
+  - r-svglite
+  - pandoc              # only if you knit anything from this env
+
+  # --- optional: keep R-side package management reproducible ---
+  - r-renv
