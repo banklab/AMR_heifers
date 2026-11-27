@@ -2,7 +2,8 @@
 
 Phenotypic and genomic characterisation of antimicrobial resistance in commensal *Escherichia coli* from weaned dairy heifers on Swiss farms with low or absent antimicrobial use.
 
-MSc thesis, University of Bern. Built on the Schmid et al. dataset (PRJNA1287220): 966 phenotyped isolates, 19 PacBio HiFi whole-genome assemblies.
+Amo Ikiror; amo.ikiror@students.unibe.ch; November 2nd 2026; MSc thesis, University of Bern. 
+Built on the Schmid et al. dataset (PRJNA1287220): 966 phenotyped isolates, 19 PacBio HiFi whole-genome assemblies.
 
 The central question is **phenotype–genotype mismatch** — isolates showing a resistance phenotype without detectable resistance genes.
 
