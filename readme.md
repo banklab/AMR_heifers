@@ -1,6 +1,8 @@
+Amo Ikiror; amo.ikiror@students.unibe.ch; November 2nd 2026.
 MSc thesis, University of Bern. Phenotypic and genomic characterisation of
 antimicrobial resistance in commensal *E. coli* from weaned dairy heifers on
 Swiss farms with low or absent antimicrobial use.
+
 
 Built on the Schmid et al. dataset (NCBI BioProject PRJNA1287220):
 966 phenotyped isolates, 19 PacBio HiFi assemblies.
